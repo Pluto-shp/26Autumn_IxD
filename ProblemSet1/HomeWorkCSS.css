@@ -1,0 +1,124 @@
+body {
+    padding-left: 5em;
+    padding-right: 5em;
+    color: rgb(0, 0, 0);
+    background-color: #fbfbfb;
+    font-family: 'Source Han Sans';
+}
+
+h1 {
+    margin-top: 0;
+    margin-bottom: 0;
+    position: relative;
+    font-family: 'Source Han Sans';
+    font-weight: bold;
+    font-size: 75px;
+    color: rgb(30, 231, 93);
+}
+
+.P1 {
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-left: 0.2em;
+    padding-top: 0.3em;
+    padding-bottom: 0.3em;
+    position: relative;
+    font-weight: 600;
+    color: rgb(255, 255, 255);
+    background-color: rgb(0, 0, 0);
+    font-size: 30px;
+    border-top-right-radius: 60px;
+}
+
+.P2 {
+    margin-top: 0;
+    margin-left: 0.2em;
+    margin-bottom: 0;
+    position: relative;
+    color: rgb(34, 34, 34);
+    font-size: 22.5px;
+}
+
+.P3 {
+    margin-top: 0em;
+    margin-bottom: 0;
+    margin-left: 0.1em;
+    position: relative;
+    color: rgb(185, 185, 185);
+    font-size: 22.5px;
+}
+
+
+
+.P5 {
+    padding-left: 1em;
+    position: relative;
+}
+
+ul.navbar {
+
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    position: absolute;
+    top: 0em;
+    left: 0em;
+}
+
+ul.navbar li {
+    background: rgb(0, 0, 0);
+    color: #fbfbfb;
+    margin: 0.5em 0;
+    padding: 0.3em;
+    border-right: 1em solid;
+    border-right-color: rgb(30, 231, 93);
+    font-size: 600;
+}
+
+ul.navbar a {
+    text-decoration: none
+}
+
+.box1 {
+    margin-top: 1em;
+    margin-bottom: 0em;
+    padding-left: 1em;
+
+    width: 350px;
+    height: 40px;
+    border-top-right-radius: 60px;
+    background: rgb(229, 229, 229);
+}
+
+.box2 {
+    width: 1345px;
+    height: 400px;
+    background: rgb(229, 229, 229);
+    position: relative;
+}
+
+.box3 {
+    margin-top: 0em;
+    margin-bottom: 1em;
+    padding-top: 1em;
+    background: rgb(80, 80, 80);
+    position: relative;
+}
+
+button {
+    margin-left: 1em;
+}
+
+address {
+    margin-top: 0em;
+    padding-top: 1em;
+    right: 1em
+}
+
+img {
+    width: 285px;
+    height: 345px;
+    margin-top: 0em;
+    margin-left: 1em;
+    position: relative;
+}
