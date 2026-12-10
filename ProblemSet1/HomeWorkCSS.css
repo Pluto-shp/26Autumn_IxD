@@ -55,7 +55,7 @@ h1 {
     position: relative;
 }
 
-ul.navbar {
+ul.list {
 
     list-style-type: none;
     padding: 0;
@@ -65,7 +65,7 @@ ul.navbar {
     left: 0em;
 }
 
-ul.navbar li {
+ul.list li {
     background: rgb(0, 0, 0);
     color: #fbfbfb;
     margin: 0.5em 0;
@@ -75,7 +75,7 @@ ul.navbar li {
     font-size: 600;
 }
 
-ul.navbar a {
+ul.list a {
     text-decoration: none
 }
 
