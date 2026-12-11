@@ -50,11 +50,6 @@ h1 {
 
 
 
-.P5 {
-    padding-left: 1em;
-    position: relative;
-}
-
 ul.list {
 
     list-style-type: none;
@@ -103,6 +98,11 @@ ul.list a {
     padding-top: 1em;
     background: rgb(80, 80, 80);
     position: relative;
+}
+
+.box4 {
+    display: flex;
+    padding-left: 1em;
 }
 
 button {

@@ -4,5 +4,5 @@ function ChangeTopiccolor() {
 }
 function LeaveNotes() {
     var i = document.getElementById("demo2");
-    i.document = prompt("请留下你想说的话吧");
+    i.innerText = prompt("请留下你想说的话吧");
 }
